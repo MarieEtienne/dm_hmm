@@ -17,8 +17,8 @@ from estimators import estimate_raw, estimate_oracle, pack_full
 from sgd_em import sgd_em
 from scenarios import SCENARIOS
 
-N_REP = 3
-N_PART_SGD = 100
+N_REP = 100
+N_PART_SGD = 500
 N_ITER_SGD = 150
 LR_SGD = 0.05
 MASTER_SEED = 2024
